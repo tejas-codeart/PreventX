@@ -1,3 +1,4 @@
+# Detector
 from scapy.all import Dot11Deauth, EAPOL, sniff
 import json
 from logger import Logger
